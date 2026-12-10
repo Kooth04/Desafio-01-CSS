@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    margin-top: 47px;
+    margin-left: 42px;
+    font-size: 14px;
+}
+
+.link-menu {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    text-align: center;
+    letter-spacing: 0.875px;
+    color: #17233D;
+    cursor: pointer;
+    margin-right: 32px;
+}
+
+button {
+    height: 51px;
+    width: 124px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: #6FBF44;
+    border-radius: 6px;
+    border: 1px solid #4CB538;
+    cursor: pointer;
+    line-height: 24px;
+    letter-spacing: 1px;
+}
+
+.logo {
+    margin: 163px 0 0 123px;
+    height: 500px;
+    width: 595px;
+    display: inline-block;
+}
+
+div {
+    display: inline-block;
+    width: 510px;
+    margin-left: 100px;
+}
+
+h1 {
+    font-size: 62px;
+    font-weight: 800;
+    line-height: 82px;
+    letter-spacing: 0.596154px;
+    color: #161A49;
+    margin-bottom: 57px;
+}
+
+p {
+    font-size: 18px;
+    font-weight: 600;
+    color: #4B505A;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    margin-bottom: 55px;
+}
+
+#learn-more {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 27px;
+    letter-spacing: 1px;
+    color: #6FBF44;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 900px) {
+    header {
+        margin: 15px 15px 0 0;
+    }
+
+    .link-menu {
+        display: none;
+    }
+
+    button {
+        height: 31px;
+        width: 91px;
+        font-size: 12px;
+        font-weight: 500;
+        margin-left: auto;
+        display: block;
+    }
+
+    .logo {
+        height: auto;
+        width: 80vw;
+        margin: 0 10vw;
+        display: block;
+        position: absolute;
+        top: 60vh;
+    }
+
+    div {
+        width: 90vw;
+        margin: 0 5vw;
+        display: block;
+    }
+
+    h1 {
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 30px;
+        letter-spacing: 0.6px;
+        text-align: center;
+        margin: 60px auto 30px;
+    }
+
+    p {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 33px;
+        letter-spacing: 0.5px;
+        text-align: center;
+        margin: 0;
+    }
+
+    #learn-more {
+        font-weight: 500;
+        line-height: 100%;
+        text-align: center;
+        display: block;
+        margin-top: 30px;
+    }
+}
