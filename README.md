@@ -27,7 +27,7 @@ Diferente dos projetos guiados em aula, **este desafio foi construído 100% de f
 ## 📂 Como executar localmente
 1. Faça o clone do repositório:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Kooth04/Desafio-01-CSS.git
    ```
 2. Abra o arquivo `index.html` no seu navegador de preferência.
 
